@@ -1,0 +1,3 @@
+c= 1  requests=12  wall= 13.4s  TTFT p50=   162ms  tok/s per-req p50= 89.7  aggregate tok/s=  83.1
+c= 4  requests=12  wall= 11.2s  TTFT p50=  2470ms  tok/s per-req p50= 32.8  aggregate tok/s= 108.7
+c= 8  requests=12  wall= 14.2s  TTFT p50=  5608ms  tok/s per-req p50= 16.5  aggregate tok/s=  90.6

@@ -1,0 +1,9 @@
+### HEALTHY
+retrieval=12/12  answers=12/12  faithful=6/12  cited=12/12
+Quality gate passed.
+### SABOTAGED
+retrieval=12/12  answers=12/12  faithful=8/12  cited=1/12
+QUALITY GATE FAILED: {'cited': 1} (thresholds {'retrieval': 10, 'answers': 8, 'faithful': 3, 'cited': 8})
+### RESTORED
+retrieval=12/12  answers=12/12  faithful=6/12  cited=11/12
+Quality gate passed.
