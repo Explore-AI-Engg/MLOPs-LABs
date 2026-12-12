@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements-serve.txt
+!serve_churn.py
+!serve_churn_monitored.py
+!model_export/
+!model_export/**
